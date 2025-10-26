@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "@clerk/express": "^1.7.37",
+    "axios": "^1.12.2",
+    "cloudinary": "^2.7.0",
+    "form-data": "^4.0.4",
+    "openai": "^6.2.0",
+    "pdf-parse": "^2.2.2"
+  }
+}
