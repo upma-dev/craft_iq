@@ -4,7 +4,11 @@
     "axios": "^1.12.2",
     "cloudinary": "^2.7.0",
     "form-data": "^4.0.4",
+    "framer-motion": "^12.23.24",
     "openai": "^6.2.0",
-    "pdf-parse": "^2.2.2"
+    "pdf-parse": "^2.2.2",
+    "react-spring": "^10.0.3",
+    "react-tooltip": "^5.30.0",
+    "recharts": "^3.3.0"
   }
 }
