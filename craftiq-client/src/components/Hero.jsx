@@ -26,6 +26,20 @@ const Hero = () => {
           Start Creating Now
         </button>
         <button
+          onClick={() => {
+            // Trigger download for desktop app
+            const link = document.createElement("a");
+            link.href = "/path/to/desktop/app/download"; // Replace with actual download URL
+            link.download = "CraftIQ-Desktop.exe"; // Replace with actual filename
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+          }}
+          className="bg-gradient-to-r from-purple-600 to-pink-600 text-white px-10 py-3 rounded-lg hover:scale-105 active:scale-95 transition-all duration-200 cursor-pointer shadow-lg hover:shadow-xl"
+        >
+          Download Desktop App
+        </button>
+        <button
           onClick={() => setShowModal(true)}
           className="bg-white px-10 py-3 rounded-lg border border-gray-300 hover:scale-105 active:scale-95 transition-all duration-200 cursor-pointer shadow-md hover:shadow-lg"
         >

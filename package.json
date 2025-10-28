@@ -1,4 +1,34 @@
 {
+  "name": "craftiq",
+  "private": true,
+  "version": "1.0.0",
+  "description": "AI-Powered Content Creation Platform",
+  "main": "electron/main.js",
+  "homepage": "./",
+  "scripts": {
+    "dev": "node init && concurrently \"npm run dev --prefix craftiq-client\" \"npm run server --prefix server\"",
+    "build": "node init && npm run build --prefix craftiq-client && npm run build --prefix server",
+    "start": "node init && concurrently \"npm run preview --prefix craftiq-client\" \"npm run server --prefix server\"",
+    "install:all": "npm install && npm install --prefix craftiq-client && npm install --prefix server",
+    "electron": "electron .",
+    "electron-dev": "ELECTRON_IS_DEV=true electron .",
+    "build-electron": "node init && npm run build && electron-builder",
+    "build-electron-win": "node init && npm run build && electron-builder --win",
+    "build-electron-mac": "node init && npm run build && electron-builder --mac",
+    "build-electron-linux": "node init && npm run build && electron-builder --linux",
+    "dist": "npm run build-electron"
+  },
+  "keywords": [
+    "ai",
+    "content-creation",
+    "react",
+    "express",
+    "openai",
+    "electron",
+    "desktop-app"
+  ],
+  "author": "Your Name",
+  "license": "ISC",
   "dependencies": {
     "@clerk/express": "^1.7.37",
     "axios": "^1.12.2",
@@ -10,5 +40,69 @@
     "react-spring": "^10.0.3",
     "react-tooltip": "^5.30.0",
     "recharts": "^3.3.0"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "electron": "^39.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.craftiq.app",
+    "productName": "CraftIQ",
+    "directories": {
+      "output": "dist-electron"
+    },
+    "files": [
+      "electron/**/*",
+      "craftiq-client/dist/**/*",
+      "server/**/*",
+      "node_modules/**/*",
+      "package.json"
+    ],
+    "mac": {
+      "category": "public.app-category.productivity",
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "x64",
+            "arm64"
+          ]
+        }
+      ]
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64",
+            "ia32"
+          ]
+        }
+      ]
+    },
+    "linux": {
+      "target": [
+        {
+          "target": "AppImage",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "deb",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "deleteAppDataOnUninstall": false
+    }
   }
 }

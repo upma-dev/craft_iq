@@ -28,6 +28,7 @@ CraftIQ is a comprehensive AI-powered platform designed to revolutionize content
 - **Dark/Light Theme**: Customizable theme support with context-based theming
 - **Authentication**: Secure user authentication powered by Clerk
 - **Real-time Feedback**: Toast notifications and loading states for better UX
+- **Desktop App**: Native desktop application support using Electron.js
 
 ## 🛠️ Tech Stack
 
@@ -55,6 +56,11 @@ CraftIQ is a comprehensive AI-powered platform designed to revolutionize content
 - **PDF-parse** - PDF processing for resume reviews
 - **Neon Database** - Serverless PostgreSQL database
 - **CORS** - Cross-origin resource sharing
+
+### Desktop App
+
+- **Electron.js** - Cross-platform desktop app framework
+- **Electron Builder** - Application packaging and distribution
 
 ## 📋 Prerequisites
 
@@ -119,6 +125,8 @@ DATABASE_URL=your_neon_database_url
 
 ## 🚀 Running the Application
 
+### Web Version
+
 1. **Start the server**
 
    ```bash
@@ -135,6 +143,40 @@ DATABASE_URL=your_neon_database_url
 
 3. **Open your browser**
    Navigate to `http://localhost:5173` (Vite default port)
+
+### Desktop Version
+
+1. **Build the application**
+
+   ```bash
+   npm run build
+   ```
+
+2. **Run the desktop app**
+
+   ```bash
+   npm run electron
+   ```
+
+## 🖥️ Building Desktop Installers
+
+Build native installers for your platform:
+
+```bash
+# Windows
+npm run build-electron-win
+
+# macOS
+npm run build-electron-mac
+
+# Linux
+npm run build-electron-linux
+
+# All platforms
+npm run dist
+```
+
+Built installers will be available in the `dist-electron/` directory.
 
 ## 📖 Usage
 
@@ -195,7 +237,11 @@ craftiq/
 │   ├── routes/             # API routes
 │   ├── server.js           # Main server file
 │   └── package.json
-├── package.json            # Root package.json
+├── electron/               # Electron desktop app files
+│   ├── main.js            # Main Electron process
+│   ├── preload.js         # Preload script for security
+│   └── window-controls.jsx # Custom window controls
+├── package.json            # Root package.json with Electron config
 └── README.md
 ```
 
@@ -227,6 +273,7 @@ This project is licensed under the ISC License - see the LICENSE file for detail
 - **Cloudinary** for image processing capabilities
 - **Vite** for fast development experience
 - **Tailwind CSS** for utility-first styling
+- **Electron** for enabling desktop app functionality
 
 ## 📞 Support
 
@@ -239,5 +286,3 @@ If you have any questions or need help, please:
 ---
 
 # **CraftIQ** - Empowering creators with the power of AI ✨
-
-# craft_iq
