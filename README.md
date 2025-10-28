@@ -241,5 +241,3 @@ If you have any questions or need help, please:
 # **CraftIQ** - Empowering creators with the power of AI ✨
 
 # craft_iq
-
-> > > > > > > ae28b4beccdb3043a2dc55ea77047e814ae9c7d9
