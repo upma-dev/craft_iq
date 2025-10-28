@@ -20,7 +20,7 @@
     },
     {
       "src": "/(.*)",
-      "dest": "/craftiq-client/dist/$1"
+      "dest": "/craftiq-client/dist/index.html"
     }
   ]
 }
