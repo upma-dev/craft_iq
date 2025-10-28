@@ -5,7 +5,7 @@
       "src": "craftiq-client/package.json",
       "use": "@vercel/static-build",
       "config": {
-        "distDir": "dist"
+        "distDir": "craftiq-client/dist"
       }
     },
     {
@@ -16,11 +16,11 @@
   "routes": [
     {
       "src": "/api/(.*)",
-      "dest": "/server/server.js"
+      "dest": "server/server.js"
     },
     {
       "src": "/(.*)",
-      "dest": "/craftiq-client/dist/index.html"
+      "dest": "craftiq-client/dist/index.html"
     }
   ]
 }
