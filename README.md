@@ -1,8 +1,6 @@
-# craft_iq
-
-> > > > > > > # ae28b4beccdb3043a2dc55ea77047e814ae9c7d9
-
 # CraftIQ - AI-Powered Content Creation Platform
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-https%3A%2F%2Fcraft--iq--bice.vercel.app%2F-blue)](https://craft-iq-bice.vercel.app/)
 
 CraftIQ is a comprehensive AI-powered platform designed to revolutionize content creation workflows. Built with modern web technologies, it offers a suite of powerful AI tools that enable users to generate high-quality articles, images, blog titles, and more, all through an intuitive and responsive web interface.
 
