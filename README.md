@@ -1,3 +1,7 @@
+# craft_iq
+
+> > > > > > > # ae28b4beccdb3043a2dc55ea77047e814ae9c7d9
+
 # CraftIQ - AI-Powered Content Creation Platform
 
 CraftIQ is a comprehensive AI-powered platform designed to revolutionize content creation workflows. Built with modern web technologies, it offers a suite of powerful AI tools that enable users to generate high-quality articles, images, blog titles, and more, all through an intuitive and responsive web interface.
@@ -67,8 +71,8 @@ Before running this project, make sure you have the following installed:
 1. **Clone the repository**
 
    ```bash
-   git clone <repository-url>
-   cd craftiq
+   git clone https://github.com/upma-dev/craft_iq.git
+   cd craft_iq
    ```
 
 2. **Install root dependencies**
@@ -236,4 +240,8 @@ If you have any questions or need help, please:
 
 ---
 
-**CraftIQ** - Empowering creators with the power of AI ✨
+# **CraftIQ** - Empowering creators with the power of AI ✨
+
+# craft_iq
+
+> > > > > > > ae28b4beccdb3043a2dc55ea77047e814ae9c7d9
