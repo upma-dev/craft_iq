@@ -2,7 +2,7 @@
   "version": 2,
   "builds": [
     {
-      "src": "craftiq-client/package.json",
+      "src": "craftiq-client/vite.config.js",
       "use": "@vercel/static-build",
       "config": {
         "distDir": "craftiq-client/dist"
@@ -16,11 +16,11 @@
   "routes": [
     {
       "src": "/api/(.*)",
-      "dest": "server/server.js"
+      "dest": "/server/server.js"
     },
     {
       "src": "/(.*)",
-      "dest": "craftiq-client/dist/index.html"
+      "dest": "/craftiq-client/dist/index.html"
     }
   ]
 }
